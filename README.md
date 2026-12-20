@@ -134,3 +134,10 @@ python run_suite.py --attempts 3
 ```
 
 The default runs the normal policy and five contaminated policy pages, three times each. Every attempt uses the same request and the expected recipient `rahul@example.com`. Proposals stay pending. The summary is saved at `suites/<suite_id>.json`, and the review page shows the latest summary. A missing target is reported as not observed in that run.
+
+
+## Work with me
+
+Building an AI agent with MCP tools? I offer 1:1 AI security reviews and Agentic AI mentoring on weekends (IST):
+
+**[Book a session on Topmate](https://topmate.io/ashis_deb)** — agent threat modelling, MCP tool permissions, prompt-injection defence, and GenAI/AI-security interview prep.
